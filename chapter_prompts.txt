@@ -1,0 +1,21 @@
+﻿CHAPTER-BY-CHAPTER WRITING PROMPTS
+
+MODULE 1: ROS 2
+Chapter 1: Explain ROS 2 middleware, nodes, topics, and services with humanoid examples.
+Chapter 2: Describe how Python agents use rclpy to control robot behavior.
+Chapter 3: Explain URDF structure and humanoid robot modeling.
+
+MODULE 2: DIGITAL TWIN
+Chapter 4: Explain physics simulation in Gazebo (gravity, collisions, dynamics).
+Chapter 5: Describe environment design and interaction in Unity.
+Chapter 6: Explain simulated sensors and their data usage.
+
+MODULE 3: AI-ROBOT BRAIN
+Chapter 7: Explain NVIDIA Isaac Sim and synthetic data generation.
+Chapter 8: Describe Visual SLAM using Isaac ROS.
+Chapter 9: Explain navigation and path planning with Nav2.
+
+MODULE 4: VISION-LANGUAGE-ACTION
+Chapter 10: Explain voice command processing and speech-to-text.
+Chapter 11: Describe language-based task planning with LLMs.
+Chapter 12: Capstone – autonomous humanoid end-to-end workflow.

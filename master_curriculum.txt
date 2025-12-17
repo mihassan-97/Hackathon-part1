@@ -1,0 +1,21 @@
+﻿MASTER CURRICULUM: PHYSICAL AI & HUMANOID ROBOTICS
+
+Module 1: The Robotic Nervous System (ROS 2)
+- ROS 2 architecture: nodes, topics, services
+- Python agents with rclpy
+- URDF modeling for humanoid robots
+
+Module 2: The Digital Twin (Gazebo & Unity)
+- Physics simulation: gravity, collisions, dynamics
+- Environment building and interaction
+- Sensor simulation: LiDAR, depth cameras, IMUs
+
+Module 3: The AI-Robot Brain (NVIDIA Isaac)
+- Photorealistic simulation and synthetic data
+- Visual SLAM and localization with Isaac ROS
+- Navigation and path planning using Nav2
+
+Module 4: Vision-Language-Action (VLA)
+- Voice-to-action using speech recognition
+- Language-based task planning with LLMs
+- Capstone: Autonomous humanoid system
